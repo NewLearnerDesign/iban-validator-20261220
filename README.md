@@ -1,5 +1,11 @@
 # Fastest Bulk IBAN Checksum Validator in Node
 
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9.svg)](https://make.fun/bounty/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9)
+[![rank](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/NewLearnerDesign/iban-validator-20261220/rank.svg)](https://make.fun/bounty/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9)
+[![reward](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/NewLearnerDesign/iban-validator-20261220/reward.svg)](https://make.fun/bounty/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9)
+
+Bounty: https://make.fun/bounty/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9
+
 Side-job entry for make.fun bounty `u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9`
 ($2 pool, 3 places, free entry, closes 21 Dec 2026 04:00 UTC / 11:00 WIB).
 
